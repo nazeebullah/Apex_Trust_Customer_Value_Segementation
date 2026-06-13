@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+mlflow
+dagshub
+pymongo
+# -e .
